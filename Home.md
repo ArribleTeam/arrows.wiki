@@ -12,12 +12,12 @@ Arrows is divided into following blocks:
 6. Timer.cs - script for activating a timer.
 * **Extensions** - scripts for extending existing functionality of classes and data types.
 1. Extensions.cs - 
-2. GeometricExtensions.cs - 
+2. GeometricExtensions.cs - contains set of useful geometric methods that make it easier to work with: Planes, Poses and Bounds
 3. ListExtensions.cs - 
 4. MathExtensions.cs - 
 5. StringExtensions.cs - 
 6. VectorExtensions.cs - 
-* **General**
+* `General` - Other scripts.
 Editor scripts (Modifies editor functionality):
 1. ConditionalProperty.cs - 
 2. TransformInspector.cs - 
@@ -28,7 +28,9 @@ Rest of the scripts:
 4. randomNameGenerator.cs - 
 5. RNG.cs - 
 6. WatchDog.cs - 
-* **Utils**
+* **Utils** - only contains coroutine manager for now
+1.
+2.
 
 
 ## How to use arrows?
