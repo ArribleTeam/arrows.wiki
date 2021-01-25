@@ -7,12 +7,12 @@ Arrows is divided into following blocks:
 1. CircularCache.cs - 
 2. Mapping.cs - 
 3. MonoSingular.cs -
-4. Pool.cs - 
+4. Pool.cs - [Object pooling pattern](https://en.wikipedia.org/wiki/Object_pool_pattern) script. Will come in handy when you have lots of objects to use throughout the game.
 5. Range.cs - 
 6. Timer.cs - 
-* Extensions
-* General
-* Utils
+* **Extensions**
+* **General**
+* **Utils**
 
 
 ## How to use arrows?
