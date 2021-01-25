@@ -8,8 +8,8 @@ Arrows is divided into following blocks:
 2. Mapping.cs - 
 3. MonoSingular.cs -
 4. Pool.cs - [Object pooling pattern](https://en.wikipedia.org/wiki/Object_pool_pattern) script. Will come in handy when you have lots of objects to use throughout the game.
-5. Range.cs - 
-6. Timer.cs - 
+5. Range.cs - struct designed to contain a Range of numbers containing max and min value of a range.
+6. Timer.cs - script for activating a timer.
 * **Extensions**
 * **General**
 * **Utils**
