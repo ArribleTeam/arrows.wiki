@@ -29,8 +29,9 @@ Arrows is divided into following blocks:
 > 5. RNG.cs - 
 > 6. WatchDog.cs - 
 * **Utils** - only contains coroutine manager for now
-> 1.
-> 2.
+> 1. CoroutineHolder.cs - empty script used by _CoroutineManager_
+> 2. CouroutineManager.cs - script to manage starting and stopping coroutines from static classes
+> 3. TestStaticClass.cs - script to test static call to coroutine manager (showcase of how to work with it)
 
 
 ## How to use arrows?
