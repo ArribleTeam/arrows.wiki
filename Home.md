@@ -18,6 +18,16 @@ Arrows is divided into following blocks:
 5. StringExtensions.cs - 
 6. VectorExtensions.cs - 
 * **General**
+Editor scripts (Modifies editor functionality):
+1. ConditionalProperty.cs - 
+2. TransformInspector.cs - 
+Rest of the scripts:
+1. ConditionalHide.cs - 
+2. Draw.cs - 
+3. Palette.cs - 
+4. randomNameGenerator.cs - 
+5. RNG.cs - 
+6. WatchDog.cs - 
 * **Utils**
 
 
