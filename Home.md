@@ -3,34 +3,34 @@ Arrows is a set of various tools oriented to help developers solve everyday mund
 
 ## Project structure and functionality
 Arrows is divided into following blocks:
-* **Components** contains following scripts:
-1. CircularCache.cs - 
-2. Mapping.cs - 
-3. MonoSingular.cs -
-4. Pool.cs - [Object pooling pattern](https://en.wikipedia.org/wiki/Object_pool_pattern) script. Will come in handy when you have lots of objects to use throughout the game.
-5. Range.cs - struct designed to contain a Range of numbers containing max and min value of a range.
-6. Timer.cs - script for activating a timer.
-* **Extensions** - scripts for extending existing functionality of classes and data types.
-1. Extensions.cs - 
-2. GeometricExtensions.cs - contains set of useful geometric methods that make it easier to work with: Planes, Poses and Bounds
-3. ListExtensions.cs - 
-4. MathExtensions.cs - 
-5. StringExtensions.cs - 
-6. VectorExtensions.cs - 
+* `Components` contains following scripts:
+> 1. CircularCache.cs - 
+> 2. Mapping.cs - 
+> 3. MonoSingular.cs -
+> 4. Pool.cs - [Object pooling pattern](https://en.wikipedia.org/wiki/Object_pool_pattern) script. Will come in handy when you have lots of objects to use throughout the game.
+> 5. Range.cs - struct designed to contain a Range of numbers containing max and min value of a range.
+> 6. Timer.cs - script for activating a timer.
+* `Extensions` - scripts for extending existing functionality of classes and data types.
+> 1. Extensions.cs - 
+> 2. GeometricExtensions.cs - contains set of useful geometric methods that make it easier to work with: Planes, Poses and Bounds
+> 3. ListExtensions.cs - 
+> 4. MathExtensions.cs - 
+> 5. StringExtensions.cs - 
+> 6. VectorExtensions.cs - 
 * `General` - Other scripts.
-Editor scripts (Modifies editor functionality):
-1. ConditionalProperty.cs - 
-2. TransformInspector.cs - 
-Rest of the scripts:
-1. ConditionalHide.cs - 
-2. Draw.cs - 
-3. Palette.cs - 
-4. randomNameGenerator.cs - 
-5. RNG.cs - 
-6. WatchDog.cs - 
+> * `Editor scripts` (Modifies editor functionality):
+> 1. ConditionalProperty.cs - 
+> 2. TransformInspector.cs - 
+> * `Rest of the scripts:`
+> 1. ConditionalHide.cs - 
+> 2. Draw.cs - 
+> 3. Palette.cs - 
+> 4. randomNameGenerator.cs - 
+> 5. RNG.cs - 
+> 6. WatchDog.cs - 
 * **Utils** - only contains coroutine manager for now
-1.
-2.
+> 1.
+> 2.
 
 
 ## How to use arrows?
