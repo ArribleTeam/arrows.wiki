@@ -27,7 +27,7 @@ Arrows is divided into following blocks:
 > 3. Palette.cs - 
 > 4. randomNameGenerator.cs - 
 > 5. RNG.cs - 
-> 6. WatchDog.cs - 
+> 6. WatchDog.cs - the script that helps you measure the time that part of the code takes to execute.
 * `Utils` - only contains coroutine manager for now
 > 1. CoroutineHolder.cs - empty script used by _CoroutineManager_
 > 2. CoroutineManager.cs - script to manage starting and stopping coroutines from static classes
